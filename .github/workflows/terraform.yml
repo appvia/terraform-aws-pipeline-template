@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   terraform:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-plan-and-apply-aws.yml@377d32953e73ecf2d97492c521301b7b24226e01 # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-plan-and-apply-aws.yml@be14050344caa4d28d539a84ce4e70980654ddcd # main
     name: Terraform Plan and Apply
     secrets:
       actions-id: "${{ secrets.ACTION_ID }}"
