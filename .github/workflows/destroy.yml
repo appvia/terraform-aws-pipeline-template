@@ -25,7 +25,7 @@ permissions:
 
 jobs:
   destroy:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-destroy.yml@be14050344caa4d28d539a84ce4e70980654ddcd # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-destroy.yml@513827cf6d6be6b1cf8c979b385d969aa8e39be1 # main
     name: Terraform Destroy
     secrets:
       actions-id: "${{ secrets.ORG_ACTIONS_APP_ID }}"
